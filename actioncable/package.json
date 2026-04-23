@@ -28,13 +28,13 @@
     "@rollup/plugin-commonjs": "^19.0.1",
     "eslint": "^4.3.0",
     "eslint-plugin-import": "^2.7.0",
-    "karma": "^3.1.1",
+    "karma": "^6.4.4",
     "karma-chrome-launcher": "^2.2.0",
     "karma-qunit": "^2.1.0",
     "karma-sauce-launcher": "^1.2.0",
     "mock-socket": "^2.0.0",
     "qunit": "^2.8.0",
-    "rollup": "^2.35.1",
+    "rollup": "^4.60.2",
     "rollup-plugin-terser": "^7.0.2"
   },
   "scripts": {
